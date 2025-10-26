@@ -1,0 +1,15 @@
+import mongoose from 'mongoose'
+
+const blogSchema=mongoose.Schema({
+    title:{type:String,required:true},
+    subTitle:{type:String,required:true},
+    description:{type:String,required:true},
+    category:{type:String,required:true},
+    image:{type:String,required:true},
+    isPublished:{type:Boolean,required:true}
+
+},{timeStamp:true});
+
+const Blog=mongoose.model('blog',blogSchema)
+
+export default Blog;
